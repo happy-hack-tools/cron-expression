@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cron Expression Explainer & Next Runs Online | Happy Hack Tools</title><link rel="canonical" href="https://tools.itsmeeamith.tech/cron-expression.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Happy Hack Tools"><meta property="og:title" content="Cron Expression Explainer & Next Runs Online | Happy Hack Tools"><meta property="og:description" content="Explain any 5-field cron expression in plain English and see the next 5 run times. Free, in-browser, with weekday names supported."><meta property="og:url" content="https://tools.itsmeeamith.tech/cron-expression.html"><meta property="og:image" content="https://itsmeeamith.tech/hbimg.jpeg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://itsmeeamith.tech/hbimg.jpeg"><meta name="robots" content="index,follow"><meta name="description" content="Explain any 5-field cron expression in plain English and see the next 5 run times. Free, in-browser, with weekday names supported.">
+<style>
+:root{--bg:#0a0f1a;--card:#111a2e;--line:#1e2c4a;--txt:#e8eefc;--mut:#93a4c4;--acc:#22d3ee;--acc2:#a3e635}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:24px 20px 60px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:10px}
+.logo{font-weight:800;font-size:22px;color:var(--txt)}.logo span{color:var(--acc)}
+nav a{margin-left:16px;color:var(--mut);font-size:15px}
+h1{font-size:38px;line-height:1.15;margin:36px 0 10px}h2{margin-top:36px}
+.lead{color:var(--mut);font-size:18px;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px}.card p{color:var(--mut);margin:0 0 14px;font-size:15px}
+.btn{display:inline-block;background:var(--acc);color:#04202b;font-weight:700;padding:11px 20px;border-radius:10px;border:0;cursor:pointer;font-size:16px}
+.btn.alt{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+input[type=text],input[type=password],textarea{width:100%;padding:13px;border-radius:10px;border:1px solid var(--line);background:#0d1526;color:var(--txt);font-size:16px;margin:8px 0}
+label{font-size:14px;color:var(--mut)}
+.out{background:#0d1526;border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:16px;word-break:break-all;white-space:pre-wrap}
+.meter{height:12px;background:#0d1526;border-radius:6px;overflow:hidden;margin:10px 0}.meter div{height:100%;width:0;transition:width .3s}
+.badge{display:inline-block;background:#132a1e;color:var(--acc2);border:1px solid #245c38;padding:3px 10px;border-radius:20px;font-size:13px;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:60px;padding-top:20px;color:var(--mut);font-size:14px}
+.ad{border:1px dashed var(--line);border-radius:12px;padding:18px;text-align:center;color:var(--mut);margin:28px 0;font-size:14px}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--line);padding:9px;text-align:left}
+.price{font-size:34px;font-weight:800}.strike{color:var(--mut);text-decoration:line-through;font-size:20px}
+</style><style>
+select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0d1526;color:var(--txt);font-size:16px;margin:8px 0}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+mark{background:#22d3ee;color:#04202b;border-radius:3px;padding:0 2px}
+.chk{display:flex;gap:8px;align-items:center;color:var(--txt);font-size:15px;margin:6px 0}
+.chk input{width:18px;height:18px;accent-color:#22d3ee}
+.bigscore{font-size:56px;font-weight:800;line-height:1}
+details{margin:10px 0}summary{cursor:pointer;font-weight:700}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+</style><meta name="theme-color" content="#080c14"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080c14'/%3E%3Cpath d='M14 46 L32 18 L50 40' stroke='%2322d3ee' stroke-width='3' fill='none'/%3E%3Ccircle cx='14' cy='46' r='6' fill='%2334f5a5'/%3E%3Ccircle cx='32' cy='18' r='7' fill='%2322d3ee'/%3E%3Ccircle cx='50' cy='40' r='6' fill='%2334f5a5'/%3E%3C/svg%3E"><meta name="mobile-web-app-capable" content="yes"><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cron Expression Explainer", "applicationCategory": "SecurityApplication", "operatingSystem": "Web browser", "url": "https://tools.itsmeeamith.tech/cron-expression.html", "description": "Explain any 5-field cron expression in plain English and see the next 5 run times. Free, in-browser, with weekday names supported.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Amith Sandesh"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does */15 * * * * mean?", "acceptedAnswer": {"@type": "Answer", "text": "Every 15 minutes: at :00, :15, :30 and :45 of every hour."}}, {"@type": "Question", "name": "What does 0 9 * * 1-5 mean?", "acceptedAnswer": {"@type": "Answer", "text": "09:00 Monday to Friday."}}, {"@type": "Question", "name": "Why didn't my cron job run?", "acceptedAnswer": {"@type": "Answer", "text": "Usually timezone mismatch, a wrong PATH in the job, or the day-of-month/day-of-week OR rule. The next-runs list above shows the real schedule."}}]}]</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="amith-design.css"><link rel="stylesheet" href="liquid-glass-lite.css"></head><body><div class="wrap">
+<header><a class="logo" href="https://tools.itsmeeamith.tech/">Happy<span>Hack</span> Tools</a>
+<nav><a href="https://tools.itsmeeamith.tech/">Tools</a><a href="https://tools.itsmeeamith.tech/soc-starter-kit.html">SOC Starter Kit</a><a href="https://instagram.com/amithh.cyber">@amithh.cyber</a></nav></header>
+<p class="breadcrumb"><a href="https://tools.itsmeeamith.tech/">← All tools</a> · Dev utilities · Cron Expression Explainer</p>
+<span class="badge">Free · in-browser · nothing uploaded</span>
+<h1>Cron Expression Explainer</h1>
+<p class="lead">Stop guessing what <span class='mono'>*/15 9-17 * * 1-5</span> does. Paste a cron line and read the schedule plus the next five times it will actually fire, in your timezone.</p>
+<script>
+function cp(id,btn){var t=document.getElementById(id).textContent;navigator.clipboard.writeText(t).then(function(){btn.textContent='Copied ✓';setTimeout(function(){btn.textContent='Copy result'},1500)})}
+function dl(id,name){var b=new Blob([document.getElementById(id).textContent],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();URL.revokeObjectURL(a.href)}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+</script><div class="privacy-note"><span aria-hidden="true">🔒</span><span><b>Runs in your browser.</b> Nothing you type here is uploaded or stored — close the tab and it is gone. This page also works offline once installed.</span></div><label>Cron expression (minute hour day month weekday)</label><input type="text" id="inp" value="*/15 9-17 * * 1-5">
+<p><button class="btn" onclick="run()">Explain cron</button></p>
+<div class="out" id="out">Plain-English schedule and next runs appear here.</div>
+<p><button class="btn alt" onclick="cp('out',this)">Copy result</button></p>
+<script>
+var MON={JAN:1,FEB:2,MAR:3,APR:4,MAY:5,JUN:6,JUL:7,AUG:8,SEP:9,OCT:10,NOV:11,DEC:12},DOW={SUN:0,MON:1,TUE:2,WED:3,THU:4,FRI:5,SAT:6};
+function field(s,min,max,names){var out=new Set();s.split(',').forEach(function(part){var step=1;if(part.includes('/')){var q=part.split('/');part=q[0];step=+q[1]}
+var lo=min,hi=max;if(part!='*'){if(part.includes('-')){var r=part.split('-');lo=val(r[0],names);hi=val(r[1],names)}else{lo=hi=val(part,names)}}
+for(var i=lo;i<=hi;i+=step)out.add(i)});return out}
+function val(s,names){s=s.toUpperCase();return names&&s in names?names[s]:+s}
+function run(){var o=document.getElementById('out'),p=document.getElementById('inp').value.trim().split(/\s+/);
+if(p.length!=5){o.textContent='Cron needs 5 fields: minute hour day-of-month month day-of-week';return}
+try{var mi=field(p[0],0,59),ho=field(p[1],0,23),dm=field(p[2],1,31),mo=field(p[3],1,12,MON),dw=field(p[4],0,7,DOW);if(dw.has(7))dw.add(0);
+var runs=[],d=new Date();d.setSeconds(0,0);d.setMinutes(d.getMinutes()+1);
+for(var i=0;i<600000&&runs.length<5;i++){var domOk=p[2]=='*'||dm.has(d.getDate()),dowOk=p[4]=='*'||dw.has(d.getDay());
+var dayOk=(p[2]!='*'&&p[4]!='*')?(domOk||dowOk):(domOk&&dowOk);
+if(mi.has(d.getMinutes())&&ho.has(d.getHours())&&mo.has(d.getMonth()+1)&&dayOk)runs.push(d.toString());
+d.setMinutes(d.getMinutes()+1)}
+o.textContent='Runs at minute(s) '+[...mi].join(',')+' of hour(s) '+[...ho].join(',')+', day-of-month '+p[2]+', month '+p[3]+', weekday '+p[4]+'.\n\nNEXT 5 RUNS (your timezone):\n'+runs.join('\n');
+}catch(e){o.textContent='Could not parse that cron expression.'}}
+run();
+</script>
+<h2>How it works</h2><p>Cron fields are <b>minute hour day-of-month month day-of-week</b>. <span class='mono'>*</span> means every, <span class='mono'>*/15</span> every 15, <span class='mono'>9-17</span> a range, <span class='mono'>1,15</span> a list. Classic trap: when both day fields are restricted, cron runs when <i>either</i> matches. Another: the server's timezone, not yours — check with <span class='mono'>timedatectl</span> before blaming the schedule.</p>
+<h2>Frequently asked questions</h2><details><summary>What does */15 * * * * mean?</summary><p>Every 15 minutes: at :00, :15, :30 and :45 of every hour.</p></details><details><summary>What does 0 9 * * 1-5 mean?</summary><p>09:00 Monday to Friday.</p></details><details><summary>Why didn't my cron job run?</summary><p>Usually timezone mismatch, a wrong PATH in the job, or the day-of-month/day-of-week OR rule. The next-runs list above shows the real schedule.</p></details>
+<section class="related-tools"><h2 class="cat-title">Related tools</h2><div class="grid"><div class="card"><h3>🕒 Timestamp Converter</h3><p>Epoch to human date and back.</p><a href="https://tools.itsmeeamith.tech/timestamp-converter.html">Open →</a></div><div class="card"><h3>🔐 Chmod Calculator</h3><p>Linux permissions without the maths headache.</p><a href="https://tools.itsmeeamith.tech/chmod-calculator.html">Open →</a></div><div class="card"><h3>🔍 Regex Tester</h3><p>Live regex matching and groups.</p><a href="https://tools.itsmeeamith.tech/regex-tester.html">Open →</a></div></div></section>
+<div class="card" style="margin-top:36px"><h3>Found this useful?</h3><p>Share it with someone learning cybersecurity — it helps Happy Hack grow.</p>
+<p><a class="btn alt" target="_blank" rel="noopener" href="https://wa.me/?text=Free%20cybersecurity%20tools%20https%3A%2F%2Ftools.itsmeeamith.tech">WhatsApp</a>
+<a class="btn alt" target="_blank" rel="noopener" href="https://t.me/share/url?url=https%3A%2F%2Ftools.itsmeeamith.tech&text=Free%20cybersecurity%20tools">Telegram</a>
+<a class="btn alt" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Free%20cybersecurity%20tools%20that%20run%20in%20your%20browser&url=https%3A%2F%2Ftools.itsmeeamith.tech">X</a></p></div>
+<footer>Built by Amithh — learning ethical hacking &amp; SOC skills in public.
+Follow the journey on <a href="https://instagram.com/amithh.cyber">Instagram @amithh.cyber</a> ·
+<a href="https://itsmeeamith.tech">itsmeeamith.tech</a> · <a href="https://blog.itsmeeamith.tech/blog">Blog</a><br>
+Tools run in your browser unless a lookup is clearly labelled. Nothing you type is stored. Educational use only.</footer>
+</div><script src="amith-design.js" defer></script><script src="liquid-glass-lite.js" defer></script></body></html>
